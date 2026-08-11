@@ -30,7 +30,7 @@ const { t } = useI18n()
 
       <!-- Page Content gets injected here -->
       <RouterView />
-<VisitorCounter />
+
       <!-- Footer -->
       <footer class="row">
         <div class="col-12 text-center">

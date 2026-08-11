@@ -86,14 +86,14 @@ const filteredProjects = computed(() => {
   const lowerQuery = searchQuery.value.toLowerCase()
   return projects.value.filter(p => {
     // Search in English fields
-    const enMatch = p.title.toLowerCase().includes(lowerQuery) || 
-                    p.description.toLowerCase().includes(lowerQuery)
+    const enMatch = (p.title || '').toLowerCase().includes(lowerQuery) || 
+                    (p.description || '').toLowerCase().includes(lowerQuery)
     
     // Search in Vietnamese fields
     const viMatch = (p.title_vi && p.title_vi.toLowerCase().includes(lowerQuery)) || 
                     (p.description_vi && p.description_vi.toLowerCase().includes(lowerQuery))
                     
-    const techMatch = p.tech_stack.toLowerCase().includes(lowerQuery)
+    const techMatch = (p.tech_stack || '').toLowerCase().includes(lowerQuery)
     
     return enMatch || viMatch || techMatch
   })
@@ -196,7 +196,7 @@ const prevSlide = () => {
                         <h3 class="tm-text-primary mb-3">{{ getTitle(project) }}</h3>
                         
                         <div class="mb-3">
-                            <span v-for="tech in project.tech_stack.split(',')" :key="tech" 
+                            <span v-for="tech in (project.tech_stack || '').split(',')" :key="tech" 
                                   class="badge badge-secondary mr-1 p-2">
                                 {{ tech.trim() }}
                             </span>

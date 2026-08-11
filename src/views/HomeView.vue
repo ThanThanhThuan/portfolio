@@ -1,3 +1,9 @@
+<script setup>
+import { useI18n } from 'vue-i18n'
+
+const { locale } = useI18n()
+</script>
+
 <template>
   <div>
     <section class="row" id="tmHome">
@@ -48,7 +54,7 @@
             <div class="tm-feature-icon-container">
                 <i class="fas fa-3x fa-layer-group"></i>
             </div>
-            <p v-if="this.$i18n.locale === 'en'" class="text-center">Responsive design, accessibility, cross-platform optimization</p>
+            <p v-if="locale === 'en'" class="text-center">Responsive design, accessibility, cross-platform optimization</p>
             <p v-else class="text-center">Thiết kế đáp ứng, khả năng tiếp cận, tối ưu hóa đa nền tảng</p>
         </div>
       </div>
@@ -60,14 +66,14 @@
         <img src="/img/call-to-action.jpg" alt="Image" class="img-fluid tm-call-to-action-image" />
         <div class="tm-bg-white tm-call-to-action-text">
           <h2 class="tm-call-to-action-title">{{ $t('home.introduction') }}</h2>
-          <p v-if="this.$i18n.locale === 'en'">I am a Full-Stack Multi-Platform Developer with expertise in building seamless digital experiences across web, mobile, and desktop environments. My skill set spans both front-end and back-end technologies, enabling me to design and implement scalable solutions that integrate modern frameworks, robust APIs, and cloud-native architectures.</p>
+          <p v-if="locale === 'en'">I am a Full-Stack Multi-Platform Developer with expertise in building seamless digital experiences across web, mobile, and desktop environments. My skill set spans both front-end and back-end technologies, enabling me to design and implement scalable solutions that integrate modern frameworks, robust APIs, and cloud-native architectures.</p>
           <p v-else>Tôi là một nhà phát triển full-stack đa nền tảng với chuyên môn trong việc xây dựng trải nghiệm kỹ thuật số liền mạch trên các môi trường web, di động và máy tính để bàn. Kỹ năng của tôi bao gồm cả công nghệ front-end và back-end, cho phép tôi thiết kế và triển khai các giải pháp có khả năng mở rộng, tích hợp các framework hiện đại, API mạnh mẽ và kiến ​​trúc đám mây.</p>
               <div class="d-flex justify-content-between">
                               <a href="https://github.com/thanthanhthuan" target="_blank" class="btn btn-dark mt-3">
                                     <i class="fab fa-github mr-1"></i> Github
                                 </a>
            <router-link class="btn btn-info mt-3" to="/contact">{{ $t('nav.contact_me') }}</router-link>
-                            </div>
+                             </div>
           
         </div>
       </div>

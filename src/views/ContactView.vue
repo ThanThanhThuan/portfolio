@@ -205,7 +205,7 @@ const submitForm = async () => {
                   class="btn btn-primary tm-btn-submit rounded-0"
                   :disabled="isLoading"
                 >
-                  {{ isLoading ? locale.value === 'en' ? 'Sending...' : 'Đang gửi...' : $t('contact.submit') }}
+                  {{ isLoading ? (locale === 'en' ? 'Sending...' : 'Đang gửi...') : $t('contact.submit') }}
                 </button>
               </div>
 
@@ -216,7 +216,7 @@ const submitForm = async () => {
             <div class="tm-bg-black-transparent tm-contact-text">
                 <i class="mx-auto mb-5 fas fa-3x fa-address-card tm-app-feature-icon"></i>
                 <h3 class="tm-service-tab-title">Than Thanh Thuan</h3>
-                <p v-if="$i18n.locale === 'en'" class="tm-service-tab-p">
+                <p v-if="locale === 'en'" class="tm-service-tab-p">
                     Full-stack developer.
                     Apps for business and everyone. <br />
                     25+ years of experiences.<br />
