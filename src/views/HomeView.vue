@@ -16,6 +16,9 @@ const { locale } = useI18n()
           <p class="tm-home-text">
             {{ $t('home.desc') }}
           </p>
+          <p class="tm-home-highlights">
+            {{ $t('home.highlights') }}
+          </p>
                   <router-link class="btn btn-primary" to="/projects">{{ $t('home.btn') }}</router-link>
         </div>
         <div class="tm-home-right">
@@ -80,3 +83,16 @@ const { locale } = useI18n()
     </section>
   </div>
 </template>
+
+<style scoped>
+.tm-home-highlights {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.35);
+  border-left: 3px solid #66ccff;
+  padding: 10px 14px;
+  margin-bottom: 24px;
+}
+</style>
