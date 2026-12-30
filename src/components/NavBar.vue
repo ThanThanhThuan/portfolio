@@ -37,6 +37,10 @@ const switchLanguage = () => {
 </li>
             <li class="nav-item">
               <div class="tm-nav-link-highlight"></div>
+              <router-link class="nav-link" to="/videos">{{ $t('nav.videos') }}</router-link>
+            </li>
+            <li class="nav-item">
+              <div class="tm-nav-link-highlight"></div>
               <router-link class="nav-link" to="/testimonials">{{ $t('nav.testimonials') }}</router-link>
             </li>
             <li class="nav-item">

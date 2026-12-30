@@ -8,6 +8,7 @@ import AdminView from '../views/AdminView.vue' // Import the new view
 import ProjectsView from '../views/ProjectsView.vue'
 import MessagesView from '../views/MessagesView.vue'
 import TestimonialsView2 from '../views/TestimonialsView2.vue'
+import VideosView from '../views/VideosView.vue'
 
 const router = createRouter({
     history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -19,6 +20,7 @@ const router = createRouter({
         { path: '/contact', name: 'contact', component: ContactView },
         { path: '/a', name: 'admin', component: AdminView },
         { path: '/projects', name: 'projects', component: ProjectsView }, // Add the new route
+        { path: '/videos', name: 'videos', component: VideosView },
         { path: '/m', name: 'messages', component: MessagesView }, // Add the new route
     ],
     // Simulate anchor scrolling behavior

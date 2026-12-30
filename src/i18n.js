@@ -10,7 +10,8 @@ const messages = {
             contact: 'Contact',
             language: 'English',
             contact_me: 'Contact Me',
-            projects: 'Projects'
+            projects: 'Projects',
+            videos: 'Videos'
         },
         home: {
             slogan: 'I can develop',
@@ -30,6 +31,17 @@ const messages = {
             email: 'Email',
             message: 'Message',
             submit: 'Submit'
+        },
+        videos: {
+            title: 'My Videos',
+            subtitle: 'Play videos directly here or watch them on YouTube',
+            search_placeholder: 'Search videos by title, topic...',
+            play: 'Play Video',
+            playing: 'Playing',
+            watch_youtube: 'Watch on YouTube',
+            no_results: 'No videos found.',
+            prev: 'Prev',
+            next: 'Next'
         }
     },
     vi: {
@@ -41,7 +53,8 @@ const messages = {
             contact: 'Liên hệ',
             language: 'Tiếng Việt',
             contact_me: 'Liên hệ với tôi',
-            projects: 'Dự án'
+            projects: 'Dự án',
+            videos: 'Video'
         },
         home: {
             slogan: 'Tôi phát triển',
@@ -61,6 +74,17 @@ const messages = {
             email: 'Email',
             message: 'Tin nhắn',
             submit: 'Gửi'
+        },
+        videos: {
+            title: 'Video của tôi',
+            subtitle: 'Phát video trực tiếp tại đây hoặc xem trên YouTube',
+            search_placeholder: 'Tìm kiếm video theo tiêu đề, chủ đề...',
+            play: 'Phát video',
+            playing: 'Đang phát',
+            watch_youtube: 'Xem trên YouTube',
+            no_results: 'Không tìm thấy video nào.',
+            prev: 'Trước',
+            next: 'Sau'
         }
     }
 }
