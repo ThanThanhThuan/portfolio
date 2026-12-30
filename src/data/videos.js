@@ -55,12 +55,23 @@ export function getYouTubeThumbnailUrl(urlOrId) {
  */
 export const videos = [
   {
+    id: 2,
+    youtubeUrl: 'https://www.youtube.com/watch?v=aiVi5xlzFtA',
+    title: 'Ohio Scenenery',
+    title_vi: 'Ohio Scenenery',
+    description: 'Watch "Ohio Scenenery" directly here or open it on YouTube.',
+    description_vi: 'Xem video "Ohio Scenenery" trực tiếp tại đây hoặc mở trên YouTube.',
+    publishedAt: '2026-12-30T04:04:41-08:00',
+    tags: ['YouTube']
+  },
+  {
     id: 1,
     youtubeUrl: 'https://www.youtube.com/watch?v=bh3fPhJnXmo',
     title: 'Chiến thắng Kỷ Dậu',
     title_vi: 'Chiến thắng Kỷ Dậu',
     description: 'Watch "Chiến thắng Kỷ Dậu" directly here or open it on YouTube.',
     description_vi: 'Xem video "Chiến thắng Kỷ Dậu" trực tiếp tại đây hoặc mở trên YouTube.',
+    publishedAt: '2026-12-29T21:17:33-08:00',
     tags: ['YouTube']
   }
 ]

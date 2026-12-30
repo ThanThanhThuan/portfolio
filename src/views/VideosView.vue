@@ -23,11 +23,20 @@ const getDescription = (video) => {
   return (locale.value === 'vi' && video.description_vi) ? video.description_vi : video.description
 }
 
+const sortedVideos = computed(() => {
+  return [...videoList].sort((a, b) => {
+    const dateA = a.publishedAt ? new Date(a.publishedAt).getTime() : 0
+    const dateB = b.publishedAt ? new Date(b.publishedAt).getTime() : 0
+    if (dateA !== dateB) return dateB - dateA
+    return (b.id || 0) - (a.id || 0)
+  })
+})
+
 const filteredVideos = computed(() => {
-  if (!searchQuery.value.trim()) return videoList
+  if (!searchQuery.value.trim()) return sortedVideos.value
 
   const q = searchQuery.value.toLowerCase().trim()
-  return videoList.filter((v) => {
+  return sortedVideos.value.filter((v) => {
     const enMatch =
       (v.title || '').toLowerCase().includes(q) ||
       (v.description || '').toLowerCase().includes(q)
