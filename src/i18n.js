@@ -14,9 +14,9 @@ const messages = {
             videos: 'Videos'
         },
         home: {
-            slogan: 'I can develop',
-            title: 'Apps for Business and Everyone',
-            desc: 'Full-stack developer',
+            slogan: 'Full-Stack Developer',
+            title: 'Production-Grade Backend Systems, AI Integration & Code Verification.',
+            desc: 'Whether you are building custom APIs, integrating AI into your product, or need a senior engineer to cross-check, secure, and optimize AI-assisted code before scaling—I help teams ship with confidence.',
             btn: 'Learn More',
             feat_perf: 'Language',
             feat_support: 'Database',
@@ -57,9 +57,9 @@ const messages = {
             videos: 'Video'
         },
         home: {
-            slogan: 'Tôi phát triển',
-            title: 'Ứng dụng cho doanh nghiệp và mọi người',
-            desc: 'Lập trình viên full-stack',
+            slogan: 'Lập trình viên Full-Stack',
+            title: 'Hệ thống Backend chuẩn Production, Tích hợp AI & Kiểm chứng Mã nguồn.',
+            desc: 'Dù bạn đang xây dựng API tùy chỉnh, tích hợp AI vào sản phẩm, hay cần một kỹ sư cấp cao kiểm tra chéo, bảo mật và tối ưu hóa mã nguồn do AI hỗ trợ trước khi mở rộng quy mô—tôi giúp đội ngũ của bạn phát hành sản phẩm một cách tự tin.',
             btn: 'Xem thêm',
             feat_perf: 'Ngôn ngữ',
             feat_support: 'Cơ sở dữ liệu',
